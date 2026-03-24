@@ -28,16 +28,9 @@ struct ContentView: View {
                     .font(.system(size: 25))
                 
                 Divider()
-             RoundedRectangle(cornerRadius: 25)
-                    .frame(height: 40)
-                    .foregroundColor(.white)
-                    .overlay(
-                        HStack { Image(systemName: "phone.fill")
-                                   .foregroundColor(.green)
-                            Text("+91 8392822445")
-                        })
-            
-                    .padding(.all)
+                infoView(text: "+91 8392822445", imageName: "phone.fill")
+                
+                   
             }
         }
     
